@@ -1,0 +1,6 @@
+{
+  "name": "Mastermoshai",
+  "description": "Offline-first, Bangla-first local AI learning assistant and textbook guide for remote students in Bangladesh.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
